@@ -20,5 +20,5 @@
 * [Language]() ✏️
 * [Team manager]() ✏️
 ### Help us
-* If you find any bugs or issues, don't leave a bad rating on spigot, just private message me on the [spigot forum](https://www.spigotmc.org/forums/) and it'll be fixed as soon as possible. 
-* Have any suggestions? Leave them in the [discussion page](https://www.spigotmc.org/threads/%E2%9A%94-sheepwarsreleased-%E2%9A%94-game-50-off-mysql-titles-languages-scoreboard-configurable.119463/) of the plugin, send me a private message using [twitter](https://twitter.com/AsynchronousVM) or contact me at roytreo28@gmail.com.
+* If you find any bugs or issues, just create a new [bug report](https://github.com/Royalphax/UltimateSheepWars/issues/new?assignees=Royalphax&labels=bug&template=bug_report.md&title=) on github and it'll be fixed as soon as possible. 
+* Have any suggestions? Leave them in a new [feature request](https://github.com/Royalphax/UltimateSheepWars/issues/new?assignees=Royalphax&labels=enhancement&template=feature_request.md&title=).
